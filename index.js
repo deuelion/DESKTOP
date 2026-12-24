@@ -8,7 +8,7 @@ function createWindow() {
     minWidth: 800,
     minHeight: 600,
     autoHideMenuBar: true,
-    icon: path.join(__dirname, "public", "icon.png"),
+    icon: path.join(__dirname, "public", "logo.png"),
     webPreferences: {
       nodeIntegration: true,
       contextIsolation: false,
