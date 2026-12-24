@@ -36,15 +36,15 @@
       "output": "dist"
     },
     "win": {
-      "icon": "public/logo.png",
+      "icon": "public/icon.png",
       "target": "nsis"
     },
     "mac": {
-      "icon": "public/logo.png",
+      "icon": "public/icon.png",
       "target": "dmg"
     },
     "linux": {
-      "icon": "public/logo.png",
+      "icon": "public/icon.png",
       "target": "AppImage"
     },
     "publish": null
